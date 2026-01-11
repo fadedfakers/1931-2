@@ -1,0 +1,36 @@
+# 多模态铁路障碍物检测与分割系统 (MultiModal Rail FOD System)
+# 推荐环境: PyTorch >= 2.0 + CUDA 11.8/12.1
+
+# 核心框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 数据处理与科学计算
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# 图像与点云处理
+opencv-python>=4.8.0
+Pillow>=10.0.0
+open3d>=0.18.0
+
+# 铁路专用库与几何计算
+# Note: raillabel 推荐安装: pip install git+https://github.com/DSD-DBS/raillabel.git
+shapely>=2.0.0
+
+# 小波变换与数学工具
+PyWavelets>=1.4.0
+
+# 机器学习与评估
+scikit-learn>=1.3.0
+pycocotools>=2.0.6
+
+# 可视化与日志
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tensorboard>=2.13.0
+tqdm>=4.65.0
+
+# 配置管理
+dataclasses-json>=0.6.0
